@@ -36,19 +36,29 @@ Or copy the folder: `cp -r skills/savvy ~/.claude/skills/`
 
 ### Codex
 
+User-wide (path from the [Codex skills docs](https://developers.openai.com/codex/skills)):
+
 ```
 mkdir -p ~/.codex/skills && cp -r skills/savvy ~/.codex/skills/
 ```
 
-If your Codex version has no skills support, paste the body of `SKILL.md` into your `AGENTS.md`.
+Restart Codex if the skill does not show up. Not tested by the author.
 
 ### Antigravity (agy)
 
-Per project:
+Per project (tested with `agy -p`):
 
 ```
 mkdir -p .agents/skills && cp -r skills/savvy .agents/skills/
 ```
+
+## Tested
+
+| Agent | Result |
+|---|---|
+| Claude Code | installed from this repo via `/plugin`, answers follow the 4-part shape |
+| Antigravity | `.agents/skills/` picked up, answer follows the shape |
+| Codex | not tested |
 
 ## License
 
