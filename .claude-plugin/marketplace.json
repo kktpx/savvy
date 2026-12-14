@@ -1,0 +1,12 @@
+{
+  "name": "savvy",
+  "description": "Savvy: concise, visual answers about code.",
+  "owner": { "name": "kktpx" },
+  "plugins": [
+    {
+      "name": "savvy",
+      "source": "./",
+      "description": "Answer code questions as a short picture: result line, one visual, locations, offer line."
+    }
+  ]
+}

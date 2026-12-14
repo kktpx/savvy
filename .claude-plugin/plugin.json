@@ -1,0 +1,9 @@
+{
+  "name": "savvy",
+  "version": "0.1.0",
+  "description": "Answer code questions as a short picture: result line, one visual, locations, offer line.",
+  "author": { "name": "kktpx" },
+  "homepage": "https://github.com/kktpx/savvy",
+  "repository": "https://github.com/kktpx/savvy",
+  "license": "MIT"
+}
